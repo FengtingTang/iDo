@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">iDo 待辦</string>
+    <string name="app_title">iDo ToDo</string>
+    <string name="stats_title">統計</string>
+    <string name="summary_active_completed">待完成 %1$d · 已完成 %2$d</string>
+    <string name="summary_total_created_completed">累計建立 %1$d · 累計完成 %2$d</string>
+
+    <string name="tab_tasks">任務</string>
+    <string name="tab_stats">統計</string>
+    <string name="clear_completed">清除已完成</string>
+
+    <string name="theme_system">系統</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+
+    <string name="add_task">新增任務</string>
+    <string name="search_label">搜尋任務</string>
+    <string name="search_placeholder">依標題或備註搜尋</string>
+
+    <string name="filter_all">全部</string>
+    <string name="filter_active">待完成</string>
+    <string name="filter_completed">已完成</string>
+
+    <string name="empty_search">找不到符合的任務</string>
+    <string name="empty_default">開始記錄你的第一個任務吧</string>
+
+    <string name="edit_task">編輯任務</string>
+    <string name="delete_task">刪除任務</string>
+    <string name="priority_prefix">優先級：%1$s</string>
+    <string name="priority_low">低</string>
+    <string name="priority_medium">中</string>
+    <string name="priority_high">高</string>
+
+    <string name="editor_create_title">新增任務</string>
+    <string name="editor_edit_title">編輯任務</string>
+    <string name="editor_task_title_label">標題 *</string>
+    <string name="editor_task_title_placeholder">例如：完成週報</string>
+    <string name="editor_note_label">備註</string>
+    <string name="editor_note_placeholder">可填寫細節說明</string>
+    <string name="editor_priority_label">優先級</string>
+    <string name="editor_set_due_date">設定截止日期</string>
+    <string name="editor_clear_due_date">清除日期</string>
+    <string name="editor_save">儲存任務</string>
+    <string name="editor_update">更新任務</string>
+
+    <string name="confirm">確定</string>
+    <string name="cancel">取消</string>
+
+    <string name="stats_total_created">累計建立</string>
+    <string name="stats_total_completed">累計完成</string>
+    <string name="stats_completion_rate">完成率</string>
+    <string name="stats_chart_title">依日期完成任務統計</string>
+    <string name="stats_chart_empty">目前沒有完成資料</string>
+
+    <string name="msg_title_required">標題不可為空</string>
+    <string name="msg_task_added">任務已新增</string>
+    <string name="msg_task_updated">任務已更新</string>
+    <string name="msg_task_marked_active">已標記為待完成</string>
+    <string name="msg_task_marked_completed">已標記為已完成</string>
+    <string name="msg_task_deleted">任務已刪除</string>
+    <string name="msg_completed_cleared">已清除所有已完成任務</string>
+    <string name="msg_theme_changed">主題已切換</string>
+</resources>
